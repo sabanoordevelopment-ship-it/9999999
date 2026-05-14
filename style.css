@@ -1,0 +1,12 @@
+.contanair p{
+    color: aqua;
+}
+.id-1 > h2{
+    color: red;
+} 
+.id-2 p+pre{
+    color: brown;
+}
+h1 ~ h2{
+    color: gold;
+}
